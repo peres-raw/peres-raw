@@ -4,7 +4,7 @@ const SUPABASE_ANON_KEY = "sb_publishable_io1xYe1p2YYdHRpRk110AA_o3Fdg2nL";
 const { createClient } = supabase;
 const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-const ADMIN_PASSWORD = "peres_raw.photography26";
+const ADMIN_PASSWORD = "peres_raw2026_";
 let isAdminLoggedIn = false;
 let currentFilter = null;
 let photosCache = [];
